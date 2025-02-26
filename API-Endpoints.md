@@ -1,4 +1,4 @@
-# [API Endpoints Documentation](api_endpoints)
+# [API Endpoints Documentation](#api_endpoints)
 
 ## SiteSettingsController
 
